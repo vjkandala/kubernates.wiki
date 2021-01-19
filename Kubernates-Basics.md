@@ -48,33 +48,33 @@ Docker Commands :
     - namespaces - 
 
 
- docker info | less 
- docker version 
- docker search <searchname>
- docker pull or docker run <imageName> echo Hello -> pull the images and prints hello 
- docker push 
- docker ps -> running container shows the list 
- docker ps -a -> show images 
- docker images -> displays list of images 
- docker run -it <imagename> /bin/bash
- docker rmi <imagename> - removes the image 
- docker run --help -> gives details of this command
- docker attach <imageName> -> will go inside the image 
- docker start <imageName> -> starts the Image as container
- docker top <imageName> -> Display PID information 
- docker cp <source> <destination> ->copy file from docker image to destination
- docker kill <imageName> -> kills containers 
- docker save --> save image into the disk and gets converted to .tar file 
- docker load --> loads .tar file and converts to image 
- docker commit --> running container changes in the images
- docker pause -> will not use the resources 
- docker umpause -> starts using the resources 
- docker rm -> removes the container 
- docker start -> container starts 
- docker stop -> stops the container 
- docker kill -> container will be killed 
- docker inspect -> docker info like IPAddress 
- dockerfile -> docker build -t <name> .
+ * docker info | less 
+*  docker version 
+*  docker search <searchname>
+*  docker pull or docker run <imageName> echo Hello -> pull the images and prints hello 
+*  docker push 
+*  docker ps -> running container shows the list 
+*  docker ps -a -> show images 
+*  docker images -> displays list of images 
+*  docker run -it <imagename> /bin/bash
+*  docker rmi <imagename> - removes the image 
+*  docker run --help -> gives details of this command
+*  docker attach <imageName> -> will go inside the image 
+*  docker start <imageName> -> starts the Image as container
+*  docker top <imageName> -> Display PID information 
+*  docker cp <source> <destination> ->copy file from docker image to destination
+*  docker kill <imageName> -> kills containers 
+*  docker save --> save image into the disk and gets converted to .tar file 
+*  docker load --> loads .tar file and converts to image 
+*  docker commit --> running container changes in the images
+*  docker pause -> will not use the resources 
+*  docker umpause -> starts using the resources 
+*  docker rm -> removes the container 
+*  docker start -> container starts 
+*  docker stop -> stops the container 
+*  docker kill -> container will be killed 
+*  docker inspect -> docker info like IPAddress 
+*  dockerfile -> docker build -t <name> .
  
  Two Types to install Kubernates : 
  
