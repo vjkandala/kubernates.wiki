@@ -145,3 +145,7 @@ minikube -
 
 https://medium.com/@AADota/kubernetes-liveness-and-readiness-probes-difference-1b659c369e17
 
+Kubernates Basics
+
+https://medium.com/swlh/kubernetes-in-a-nutshell-tutorial-for-beginners-caa442dfd6c0
+
