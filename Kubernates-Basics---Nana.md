@@ -32,10 +32,11 @@ Kubernates Components :
   - Used to store credentails, certificate.
 * Deployment 
   - Another Abstraction of PODS, you can scale up or down or create replica.
-
-Volume : 
+* Volume : 
   - Attaches the physical storage(Cloud Storage or local storage) to the POD.
+* Replica 
+  - Copies of PODS
+  - DB can't be replicated because it has state i.e data it can handled by **Statefulset**
 
-Replica : 
 
 
