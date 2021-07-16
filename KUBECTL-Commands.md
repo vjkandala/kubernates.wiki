@@ -8,4 +8,6 @@
 * kubectl describe pod [PODNAME] - gives state of the POD
 * kubectl log [PODNAME]
 * kubectl exec -it [PODNAME]  -- bin/bash 
+* kubectl delete deployment [deployment]
+* 
 
