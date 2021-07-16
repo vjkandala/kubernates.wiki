@@ -17,4 +17,10 @@ Kubernates Components :
   - Abstraction over the container
   - Usually 1 application per pod
   - Each Pod get its own IP Address so that it can communicate with the other Pod.
+* Service
+  - Permanent IP Address
+  - Lifecycle of Pod and service not connected.
+  - Even if PODS dies, service stays 
+  - Application POD needs to be accessible via browser through **External Services** 
+  - DB POD shouldnt be accessible - **Internal Services**
 
