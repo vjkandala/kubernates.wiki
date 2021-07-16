@@ -10,3 +10,11 @@ what type of kubernates solves problem ?
 * * High Availability or no downtime 
 * * Scalability or High Performance
 * * Disaster recovery or backup and restore
+
+Kubernates Components : 
+* Pod 
+  - Smallest unit of K8s
+  - Abstraction over the container
+  - Usually 1 application per pod
+  - Each Pod get its own IP Address so that it can communicate with the other Pod.
+
