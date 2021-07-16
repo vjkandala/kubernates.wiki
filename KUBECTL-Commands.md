@@ -2,3 +2,4 @@
 * kubectl get services - 
 * kubectl create deployment NAME --image = image
 * kubectl get deployment 
+* kubectl get pod
