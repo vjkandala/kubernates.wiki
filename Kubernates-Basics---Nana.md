@@ -48,6 +48,7 @@ Kubernates - worker machine in k8s cluster
   - - API Server(Cluster Gateway) 
   - - - If we want to deploy any app, we interact with the API Server
   - - - Acts like gate keeper for authentication 
-  - -  
+  - -  Scheduler 
+  - - - Decides where to run the POD in the node  , FLOW - SCHEDULE A POD -> API SERVER -> SCHEDULER
 
 
