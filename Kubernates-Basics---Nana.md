@@ -18,6 +18,7 @@ Kubernates Components :
   - Usually 1 application per pod
   - Each Pod get its own IP Address so that it can communicate with the other Pod.
 * Service
+  - Acts like load balancer 
   - Permanent IP Address
   - Lifecycle of Pod and service not connected.
   - Even if PODS dies, service stays 
@@ -29,9 +30,12 @@ Kubernates Components :
   - Dont put user and password in config Maps
 * Secrets 
   - Used to store credentails, certificate.
+* Deployment 
+  - Another Abstraction of PODS, you can scale up or down or create replica.
 
 Volume : 
   - Attaches the physical storage(Cloud Storage or local storage) to the POD.
 
+Replica : 
 
 
