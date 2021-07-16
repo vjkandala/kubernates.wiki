@@ -42,7 +42,7 @@ Kubernates - worker machine in k8s cluster
   - Each node has multiple pods in it
   - 3 Node processor should be available in k8s nodes 
   - - Container Runtime ex: Docker
-  - - Kubelet : Communicates with the container runtime and nodes
+  - - Kubelet : Communicates with the container runtime and nodes, assigns CPU and Memory to PODS, even restarts or STOP pods.
   - - Kube proxy : kube-proxy manages forwarding of traffic from services to PODS.
 
 
