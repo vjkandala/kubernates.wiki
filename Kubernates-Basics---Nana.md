@@ -30,3 +30,8 @@ Kubernates Components :
 * Secrets 
   - Used to store credentails, certificate.
 
+Volume : 
+  - Attaches the physical storage(Cloud Storage or local storage) to the POD.
+
+
+
