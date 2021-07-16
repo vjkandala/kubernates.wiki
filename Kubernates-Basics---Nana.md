@@ -23,5 +23,10 @@ Kubernates Components :
   - Even if PODS dies, service stays 
   - Application POD needs to be accessible via browser through **External Services** 
   - DB POD shouldnt be accessible - **Internal Services**
-* Config Maps & 
+* Config Maps
+  - External configuration to your application
+  - contains config like database url 
+  - Dont put user and password in config Maps
+* Secrets 
+  - Used to store credentails, certificate.
 
