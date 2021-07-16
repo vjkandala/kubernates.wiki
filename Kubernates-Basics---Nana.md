@@ -41,8 +41,8 @@ Kubernates Components :
 Kubernates - worker machine in k8s cluster
   - Each node has multiple pods in it
   - 3 Node processor should be available in k8s nodes 
-  - - Container Runtime 
-  - - Kubelet 
-  - - Kube proxy 
+  - - Container Runtime ex: Docker
+  - - Kubelet : Communicates with the PODS 
+  - - Kube proxy : kube-proxy manages forwarding of traffic addressed to the virtual IP addresses (VIPs) of the cluster's 
 
 
