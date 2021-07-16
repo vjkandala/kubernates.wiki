@@ -5,4 +5,5 @@
 * kubectl get pod
 * kubectl get replicaset 
 * kubectl edit deployment - opens yaml where we can edit 
+* kubectl describe pod <PODNAME>
 
