@@ -44,5 +44,10 @@ Kubernates - worker machine in k8s cluster
   - - Container Runtime ex: Docker
   - - Kubelet : Communicates with the container runtime and nodes, assigns CPU and Memory to PODS, even restarts or STOP pods.
   - - Kube proxy : kube-proxy manages forwarding of traffic from services to PODS.
+  - Master Node has 4 Processors
+  - - API Server(Cluster Gateway) 
+  - - - If we want to deploy any app, we interact with the API Server
+  - - - Acts like gate keeper for authentication 
+  - -  
 
 
