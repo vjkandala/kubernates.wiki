@@ -9,5 +9,5 @@
 * kubectl log [PODNAME]
 * kubectl exec -it [PODNAME]  -- bin/bash 
 * kubectl delete deployment [deployment]
-* 
+* kubectl apply -f [filename] - container list of configuration data 
 
