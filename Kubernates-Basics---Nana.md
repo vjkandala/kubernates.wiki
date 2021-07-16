@@ -56,4 +56,9 @@ Kubernates - worker machine in k8s cluster
   - - - CLuster brain and Key value store 
   - - - Every change gets saved here - like POD is killed or what resources are available
 
+MiniKube - Single Node where Master Processes and worker node processes are installed.
+
+KubeCTL - command line tool for K8s.
+
+
 
