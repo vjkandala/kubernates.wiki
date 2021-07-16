@@ -3,3 +3,5 @@
 * kubectl create deployment NAME --image = image
 * kubectl get deployment 
 * kubectl get pod
+* kubectl get replicaset 
+
