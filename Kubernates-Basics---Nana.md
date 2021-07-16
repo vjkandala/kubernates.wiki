@@ -38,5 +38,11 @@ Kubernates Components :
   - Copies of PODS
   - DB can't be replicated because it has state i.e data it can handled by **Statefulset**
 
+Kubernates - worker machine in k8s cluster
+  - Each node has multiple pods in it
+  - 3 Node processor should be available in k8s nodes 
+  - - Container Runtime 
+  - - Kubelet 
+  - - Kube proxy 
 
 
