@@ -23,4 +23,5 @@ Kubernates Components :
   - Even if PODS dies, service stays 
   - Application POD needs to be accessible via browser through **External Services** 
   - DB POD shouldnt be accessible - **Internal Services**
+* Config Maps & 
 
