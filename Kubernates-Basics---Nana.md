@@ -5,3 +5,8 @@ What is Kubernates  ?
 * Helps you manage containerized application in different deployment environments.(Physical, Virtual Machine, cloud or hybrid cloud)
 
 what type of kubernates solves problem ? 
+* Moving to microservices world we have many containers, managing 1000's of containers is big headache, this is where kubernates comes into picture.
+* Solves problems like : Features of Kubernates
+* * High Availability or no downtime 
+* * Scalability or High Performance
+* * Disaster recovery or backup and restore
