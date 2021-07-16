@@ -52,5 +52,8 @@ Kubernates - worker machine in k8s cluster
   - - - Decides where to run the POD in the node  , FLOW - SCHEDULE A POD -> API SERVER -> SCHEDULER
   - - **Controller Manager **
   - - - Whenever if any PODS dies and needs to be identified and to be rescheduled
+  - - ETCD 
+  - - - CLuster brain and Key value store 
+  - - - Every change gets saved here - like POD is killed or what resources are available
 
 
