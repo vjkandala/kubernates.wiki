@@ -60,5 +60,7 @@ MiniKube - Single Node where Master Processes and worker node processes are inst
 
 KubeCTL - command line tool for K8s.
 
+Layers of Abstraction : 
+* Deployment manages a Replicaset manages a POD which is abstraction of running container
 
 
