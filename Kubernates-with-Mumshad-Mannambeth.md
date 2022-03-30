@@ -28,5 +28,12 @@ When you install Kubernetes on a system, you're actually installing the followin
 * Container Runtime is the underlying software that is used to run containers.
 * Kubelet : is the agent that runs on each node in the cluster. The agent is responsible for making sure that the containers are running on the nodes as expected. 
 
+Master VS Worker Node : 
+* master server has the kube API server and that is what makes it a master and Kubelet agent that is responsible for interacting with a master.
+* Master has etcd where all health information is stored about the node.
+* Master has controller and Scheduler 
+
+Kubectl : The kubectl tool is used to deploy and manage applications on a Kubernetes cluster. to get cluster information, to get the status of other nodes in the cluster and to manage many other things.
+
 
 
