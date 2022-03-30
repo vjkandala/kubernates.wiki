@@ -37,6 +37,12 @@ Kubectl : The kubectl tool is used to deploy and manage applications on a Kubern
 
 Pods : single instance of an application.
 
+YML in kubernates : 
 
+* API version : version of the Kubernetes API you're using to create the objects.
+* Kind : The kind refers to the type of object we are trying to create which in this case happens to be a POD.
+* * Type of Kind - POD,Service, ReplicaSet, Deployment
+* Metadata : data about the object like its name labels etc. 
+* Spec: additional information to Kubernetes pertaining to that object.
 
 
