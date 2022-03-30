@@ -7,3 +7,14 @@ Containers : why do we need containers ? Problem we call it as Matrix from Hell 
 * Compatibility/Dependency
 * Long setup time
 * Different Dev/Test/Prod environments
+
+what is Containers ? All below runs under the Docker runtime environment on top of Shared OS Kernal
+
+* Processes
+* Network
+* Mounts
+
+Container Orchestration : 
+
+
+
