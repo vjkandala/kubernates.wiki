@@ -48,3 +48,7 @@ YML in kubernates :
 Replication Controller vs Replication sets : 
 * Replication Controller ensures that a specified number of pod replicas are running at any one time
 * Replication controller is the older technology that is being replaced by replicas set properly.
+
+Services : 
+* services that enable connectivity between these groups of parts.
+* For example, our application has groups of parties running various sections, such as a group for serving front end load to users and other groups for running back and processes, and a third group connecting, services help in connecting between these.
