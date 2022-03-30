@@ -35,5 +35,8 @@ Master VS Worker Node :
 
 Kubectl : The kubectl tool is used to deploy and manage applications on a Kubernetes cluster. to get cluster information, to get the status of other nodes in the cluster and to manage many other things.
 
+Pods : single instance of an application.
+
+
 
 
