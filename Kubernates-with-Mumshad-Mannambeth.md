@@ -45,4 +45,6 @@ YML in kubernates :
 * Metadata : data about the object like its name labels etc. 
 * Spec: additional information to Kubernetes pertaining to that object.
 
-
+Replication Controller vs Replication sets : 
+* Replication Controller ensures that a specified number of pod replicas are running at any one time
+* Replication controller is the older technology that is being replaced by replicas set properly.
