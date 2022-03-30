@@ -52,3 +52,8 @@ Replication Controller vs Replication sets :
 Services : 
 * services that enable connectivity between these groups of parts.
 * For example, our application has groups of parties running various sections, such as a group for serving front end load to users and other groups for running back and processes, and a third group connecting, services help in connecting between these.
+* Service Type : 
+ * Node Port : the service makes an internal port accessible on a port on the node.
+ * CluserIP : service creates a virtual IP inside the cluster to enable communication between different services, such as a set of front end servers to 
+   a set of backend servers.
+ * 
