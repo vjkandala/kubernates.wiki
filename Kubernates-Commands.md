@@ -6,3 +6,5 @@
 * kubectl get replicasets
 * kubectl get deployment
 * kubectl get service
+* kubectl get pods -o wide 
+* kubectl explains pods - its like help 
