@@ -1,2 +1,3 @@
 * kubectl version - talk about the version
-* kubectl create deployment hello-world-rest-api --image=in28min/hello-world-rest:1.0.0.Release
+* kubectl create deployment hello-world-rest-api --image=in28min/hello-world-rest:1.0.0.Release - Doing deployment
+* kubectl expose deployment hello-world-rest-api --type=LoadBalancer --port=8080 - Expose to outside world.
