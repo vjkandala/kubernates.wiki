@@ -8,3 +8,4 @@
 * kubectl get service
 * kubectl get pods -o wide 
 * kubectl explains pods - its like help 
+* kubectl describe pod <Podname>
