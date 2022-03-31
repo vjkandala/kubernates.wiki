@@ -11,3 +11,4 @@
 * kubectl describe pod **Podname**
 * kubectl delete pod **podname**
 * kubectl scale deployment **podname** --replicas=3
+* kubectl set image deployment **podname** **podname**=**DUMMY-IMAGE** 
